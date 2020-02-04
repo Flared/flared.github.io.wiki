@@ -30,6 +30,10 @@ There are a lot of exciting things to do with python-purple, and we would love t
 
 python-purple allows for using libpurple in python programs. However, libpurple plugins for supporting new chat protocols must still be written in C. It would be interesting to explore methods that would allow for writing libpurple plugins in Python.
 
+### support for libpurple 3.0
+
+lorem ipsum sum sum lorem yolo
+
 
 ### rust bindings for python-purple
 

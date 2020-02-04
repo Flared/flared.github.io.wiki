@@ -23,7 +23,7 @@ In 2019, Flare Systems has brought the project back to life at [flared/python-pu
 
 ## Ideas
 
-There are a number of improvements  
+There are a lot of exciting things to do with python-purple, and we would love to receive original ideas. Please use this list as a guideline and feel free to suggest related ideas.
 
 
 # dramatiq tasks-dashboard

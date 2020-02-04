@@ -28,7 +28,7 @@ There are a lot of exciting things to do with python-purple, and we would love t
 
 ### libpurple plugins in python
 
-python-purpls allows for using libpurple in python programs. However, libpurple plugins for supporting new chat protocols must still be written in C. It would be interesting to explore methods that would allow for writing libpurple plugins in Python.
+python-purple allows for using libpurple in python programs. However, libpurple plugins for supporting new chat protocols must still be written in C. It would be interesting to explore methods that would allow for writing libpurple plugins in Python.
 
 
 ### rust bindings for python-purple

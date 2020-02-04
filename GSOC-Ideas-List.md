@@ -1,3 +1,30 @@
+# Intro
+
 Welcome to Flare System's ideas list for Google Summer of Code 2020.
 
-Flare Systems is
+Flare Systems helps their customers monitor their digital footprint to reduce digital risk and fraud. We enable financial institutions to continuously monitor threats caused by human error and malicious actors to protect their data, financial resources, and reputation.
+
+Flare Systems's core technology stack is built on open source software. Contributing back to these projects is an essential part of the company's values.
+
+For this year's Google Summer of Code, we have identified two projects for which we will be accepting proposals.
+
+
+# python-purple
+
+[libpurple](https://developer.pidgin.im/wiki/WhatIsLibpurple) is a library used for developing IM programs. The community has written libpurple plugins to support various IM protocols such as IRC or Jabber. These plugins can then be used by all programs that use libpurple, allowing for sharing code easily between programs.
+
+There used to be a project to create python bindings for libpurple, allowing python users to quickly create IM programs that can interact with multiple chat protocols. However, the project was never brought to a usable state and all activity ceased in 2011.
+
+In 2019, Flare Systems has brought the project [back to life](https://github.com/flared/python-purple). Since then, most of the codebase has been rewritten and the following changes were made:
+ - ported to python3
+ - mypy support
+ - created tests 
+ - improved and simplified the API
+
+## Ideas
+
+There are a number of improvements  
+
+
+# dramatiq tasks-dashboard
+

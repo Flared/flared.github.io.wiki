@@ -30,7 +30,7 @@ There are a lot of exciting things to do with python-purple, and we would love t
 
 python-purple allows for using libpurple in python programs. However, libpurple plugins for supporting new chat protocols must still be written in C. It would be interesting to explore methods that would allow for writing libpurple plugins in Python.
 
-### support for libpurple 3.0
+### support for libpurple 3.x
 
 Python-purple is currently built and tested against libpurple 2.x. However, the developement of new plugins and features is most likely going to happen in the developement version of libpurple, 3.x. It would be interesting to begin testing python-purple with libpurple 3.0 and see what works needs to be done to support the new 3.0 features.
 

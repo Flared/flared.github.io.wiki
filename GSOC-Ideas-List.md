@@ -37,3 +37,10 @@ python-purple is currently built and tested against libpurple 2.x. However, the 
 
 # dramatiq tasks-dashboard
 
+
+
+# Contact
+
+While all applications need to be submitted trough the Google Summer of code website, it would increase your chance of being selected if you communicated with us in advance to discuss your ideas. This is especially important for original ideas.
+
+Feel free to ask questions and discuss ideas at opensource@flare.systems

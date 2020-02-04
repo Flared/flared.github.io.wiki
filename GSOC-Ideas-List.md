@@ -16,10 +16,10 @@ For this year's Google Summer of Code, we have identified two projects for which
 There used to be a project to create python bindings for libpurple, allowing python users to quickly create IM programs that can interact with multiple chat protocols. However, the project was never brought to a usable state and all activity ceased in 2011.
 
 In 2019, Flare Systems has brought the project back to life at [flared/python-purple](https://github.com/flared/python-purple). Since then, most of the codebase has been rewritten and the following changes were made:
- - ported to python3
- - mypy support
- - created tests 
  - improved and simplified the API
+ - ported to python3
+ - created tests 
+ - mypy support
 
 ## Ideas
 

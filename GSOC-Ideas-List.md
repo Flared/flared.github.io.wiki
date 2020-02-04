@@ -32,12 +32,8 @@ python-purple allows for using libpurple in python programs. However, libpurple 
 
 ### support for libpurple 3.0
 
-lorem ipsum sum sum lorem yolo
+Python-purple is currently built and tested against libpurple 2.x. However, the developement of new plugins and features is most likely going to happen in the developement version of libpurple, 3.x. It would be interesting to begin testing python-purple with libpurple 3.0 and see what works needs to be done to support the new 3.0 features.
 
-
-### rust bindings for python-purple
-
-salut isra. Est-ce que tu pense que rust -> python -> c, c'est une bonne idée?
 
 # dramatiq tasks-dashboard
 
